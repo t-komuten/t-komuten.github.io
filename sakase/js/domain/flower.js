@@ -46,9 +46,10 @@ export const MONTH_FLOWERS = [
   { name: "ポインセチア", petal: "#c92a32", center: "#f2c14e" },
 ];
 
+// 2027-01-02: アイコン（ひまわり）に合わせて、花は通年ひまわりに固定する（がくの指示）。
+// MONTH_FLOWERS の月替わりデータは将来戻せるよう残し、選択だけを固定する。
 export function flowerOfMonth(ym) {
-  const m = Number(String(ym).slice(5, 7));
-  return MONTH_FLOWERS[m - 1];
+  return MONTH_FLOWERS[6]; // ひまわり
 }
 
 /**
