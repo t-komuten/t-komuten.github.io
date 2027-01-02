@@ -7,7 +7,7 @@ export function renderNameSelect(container) {
   container.innerHTML = `
     <main class="name-select">
       <h1>あなたは誰？</h1>
-      <p class="note">${state.household?.name ?? ""}の家事🌸咲かせ</p>
+      <p class="note">${state.household?.name ?? ""}の家事🌻咲かせ</p>
       <div class="name-cards">
         ${state.members.map((m) => `
           <button class="name-card" type="button" data-member="${m.id}">${m.name}</button>

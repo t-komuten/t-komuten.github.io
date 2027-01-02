@@ -6,7 +6,7 @@ import { state, resolveHousehold } from "../state.js";
 export function renderEntry(container) {
   container.innerHTML = `
     <main class="entry">
-      <h1 class="entry-title">家事🌸咲かせ</h1>
+      <h1 class="entry-title">家事🌻咲かせ</h1>
       <p class="entry-sub">家族の花を育てましょう</p>
 
       <section class="entry-block">
@@ -65,7 +65,7 @@ export function renderEntry(container) {
 export function renderCreateHousehold(container) {
   container.innerHTML = `
     <main class="entry">
-      <h1 class="entry-title">家事🌸咲かせ</h1>
+      <h1 class="entry-title">家事🌻咲かせ</h1>
       <p class="entry-sub">管理者として入りました。世帯を作りましょう</p>
       <section class="entry-block">
         <label class="field">世帯の名前

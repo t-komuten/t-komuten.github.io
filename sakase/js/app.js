@@ -27,7 +27,7 @@ function route() {
 function renderHeader() {
   const me = currentMember();
   header.innerHTML = state.household ? `
-    <span class="hh-name">${state.household.name}の家事🌸咲かせ</span>
+    <span class="hh-name">${state.household.name}の家事🌻咲かせ</span>
     <button class="me-btn" id="me-btn" type="button">${me ? me.name : "名前を選ぶ"}</button>` : "";
   const btn = document.getElementById("me-btn");
   if (btn) btn.addEventListener("click", () => { location.hash = "#/name"; });
@@ -53,7 +53,7 @@ async function render() {
   const { page, sub } = route();
 
   if (configMissing) {
-    view.innerHTML = `<main class="entry"><h1>家事🌸咲かせ</h1>
+    view.innerHTML = `<main class="entry"><h1>家事🌻咲かせ</h1>
       <p class="note">接続設定（config.js）がまだ入っていません。Supabase の URL と anon キーを設定してください。</p></main>`;
     tabbar.hidden = true;
     header.innerHTML = "";
@@ -63,7 +63,7 @@ async function render() {
   try {
     await ensureSession();
   } catch (e) {
-    view.innerHTML = `<main class="entry"><h1>家事🌸咲かせ</h1>
+    view.innerHTML = `<main class="entry"><h1>家事🌻咲かせ</h1>
       <p class="note">もう一度つなぎます。記録は残っています</p>
       <button class="btn primary" onclick="location.reload()">開き直す</button></main>`;
     return;

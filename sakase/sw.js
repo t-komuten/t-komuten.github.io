@@ -1,7 +1,7 @@
 // 家事🌸咲かせ Service Worker
 // 方針: 同一オリジンの静的アセットのみ stale-while-revalidate（キャッシュを返しつつ裏で更新）。
 // Supabase など他オリジンへのリクエストは一切キャッシュせず素通りする。
-const CACHE_NAME = 'kaji-sakase-v3';
+const CACHE_NAME = 'kaji-sakase-v4';
 
 // アプリシェルの静的アセット（同一オリジン）
 const PRECACHE_URLS = [
